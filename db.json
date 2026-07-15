@@ -1,0 +1,19 @@
+{
+  "employees": [
+    {
+      "name": "shivam nayak",
+      "email": "ui@gmail.com",
+      "department": "ii",
+      "salary": "7",
+      "id": "Ygl2byfY2Hs"
+    },
+    {
+      "name": "meshwa",
+      "email": "meshwa@gmail.com",
+      "department": "HR",
+      "salary": "2300090",
+      "id": "dapToVcnHtw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
