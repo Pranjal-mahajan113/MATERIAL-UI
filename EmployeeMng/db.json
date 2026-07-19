@@ -1,0 +1,19 @@
+{
+  "employees": [
+    {
+      "name": "Pranjal mahajan",
+      "email": "mahajanpranjal5655@gmail.com",
+      "department": "IT",
+      "salary": "9000",
+      "id": "rZP2keP3C1c"
+    },
+    {
+      "name": "Pranjal mahajan",
+      "email": "mahajanpranjal5655@gmail.com",
+      "department": "IT",
+      "salary": "9000",
+      "id": "YQUuxf8jE0A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
